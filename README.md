@@ -1,4 +1,4 @@
-# 🐍 PCEP Gehirn-Trainer Ultimate (200 Fragen Edition)
+# 🐍 PCEP Gehirn-Trainer Ultimate (300 Fragen Edition)
 
 <div align="center">
 
@@ -8,50 +8,51 @@
 
 ---
 
-Ein interaktiver Prüfungs- und Fangfragen-Trainer für die offizielle **Certified Entry-Level Python Programmer (`PCEP-30-02` & `PCEP-30-03`)** Zertifizierung des Python Institute (OpenEDG).
-
-Entwickelt als **Zero-Dependency Web-App (HTML5/JS)** sowie als **Python Desktop-App (`tkinter`)** – speziell konzipiert, um englische Original-Prüfungsfragen mit deutschen Erklärungen auf zwei Verständnisebenen (*„👶 Für 5-Jährige"* & *„🤓 Profi-Regel"*) systematisch zu meistern.
-
----
+Ein unabhängiger Lerntrainer mit selbst erstellten englischen Übungs- und Fangfragen nach den Lernzielen der PCEP-Zertifizierung des Python Institute (OpenEDG). Keine Originalprüfungsfragen und keine offizielle Prüfungssoftware. Der Schwerpunkt liegt auf **PCEP-30-02**; der bestehende 30-03-Zusatzmodus bleibt optional.
 
 ## ✨ Features & Lern-Modi
 
-* 📚 **200 handverlesene PCEP-Fragen** nach offizieller Prüfungsgewichtung:
-  * **🧮 Block 1 (18%):** Grundlagen, Zahlensysteme (`0b`, `0o`, `0x`), Operatoren-Rangfolge (`**`, `//`, `%`, Bitwise) & `print()` / `input()`
-  * **🔁 Block 2 (29%):** Kontrollstrukturen (`if/elif/else`), Schleifen (`for`, `while`, `range`), `break` / `continue` & die `for...else`-Falle
-  * **📦 Block 3 (25%):** Datenstrukturen (`list`, `tuple`, `dict`, `str`), Slicing, Aliasing (`b = a` vs. `a[:]`) & Methoden
-  * **🧯 Block 4 (28%):** Funktionen, Scope (`global`, `UnboundLocalError`), Default-Parameter & die `BaseException`-Hierarchie
-  * **📁 Block 5 (Zusatz für PCEP-30-03):** Dateioperationen (`with open`), `csv`, `math`, `random`, `set` & `f-Strings`
-* 🪤 **79 markierte Fangfragen (Trap-Mode):** Gezieltes Training der typischen OpenEDG-Stolpersteine.
-* 🇩🇪 **1-Klick Deutsch-Übersetzer:** Jede Frage ist wie in der echten Prüfung auf Englisch formuliert, lässt sich aber jederzeit per Knopfdruck (oder Dauer-Schalter) auf Deutsch übersetzen.
-* 📦 **Automatische Fehler-Kiste (Spaced Repetition):** Falsch beantwortete Fragen landen automatisch in der Fehler-Kiste und verschwinden erst, wenn sie dort korrekt gelöst wurden.
-* 🎓 **Realistische Prüfungssimulation:**
-  * **PCEP-30-02:** 30 Fragen · 40 Minuten Timer · 70 % Bestehensgrenze
-  * **PCEP-30-03:** 35 Fragen · 50 Minuten Timer · 70 % Bestehensgrenze
-  * Inklusive Fragen-Navigator, Markierungsfunktion (`🚩`) und anschließender Stärken-/Schwächen-Analyse pro Themenblock.
-* 📜 **Integrierter Spickzettel & 🇬🇧 Englisch-Überlebens-Wörterbuch:** Alle 25 Kernregeln, Operator-Prioritäten, der Exception-Stammbaum und die wichtigsten englischen Prüfungsbegriffe auf einen Blick.
+* **300 Fragen insgesamt, 278 im Standardmodus PCEP-30-02.**
+* **240 Single-Choice-, 25 Select-TWO-, 20 Code-Lücken- und 15 Code-Sortieraufgaben.**
+* 28 längere Codefragen aus sieben parametrisierbaren Aufgabenfamilien mit 42 Parameterkombinationen.
+* **157 markierte Fangfragen insgesamt (150 im 30-02-Modus).**
+* Zwei eigenständige Erklärungsebenen: 👶 bildhafte Kohlenstoff-Erklärung und 🤓 fachliche Profi-Regel.
+* Antwortbezogene Fehlerhinweise, 28 Fragen mit Trace Tables und mehrzeilige Musterlösungen für Sortieraufgaben.
+* Deutsche Übersetzung, Ränge, Streaks, Fehler-Kiste und gespeicherter Lernfortschritt.
+* Integrierter Spickzettel, Operator-Rangfolge, Exception-Stammbaum und englisch-deutsches Prüfungswörterbuch.
 
----
+### Themen und Prüfungsgewichtung (PCEP-30-02)
+
+| Block | Thema | Fragen pro Prüfung | Gewicht |
+| --- | --- | ---: | ---: |
+| 1 | Grundlagen und Operatoren | 7 | 18 % |
+| 2 | Kontrollfluss und Schleifen | 8 | 29 % |
+| 3 | Listen, Tupel, Dictionaries, Strings | 7 | 25 % |
+| 4 | Funktionen und Exceptions | 8 | 28 % |
+| Gesamt | | 30 | 100 % |
+
+40 Minuten, Bestehensgrenze 70 %. Die Punkteberechnung ist eine **blockgewichtete Näherung** mit gleicher Bewertung innerhalb jedes Blocks, keine Rekonstruktion offizieller Einzelgewichte. Mehrfachauswahl und Sortierung werden vollständig richtig oder falsch gewertet. Der optionale 30-03-Zusatzmodus (35 Fragen, 50 Minuten) ist nicht als gleichwertig verifizierte Prüfungssimulation anzusehen.
+
+Offizieller Lehrplan: [PCEP-30-02 Exam Syllabus](https://pythoninstitute.org/pcep-30-02-exam-syllabus).
 
 ## 🚀 Schnellstart
 
-* **Online im Browser (PC, Mac, Tablet & Smartphone):** Oben auf den gelben Start-Button klicken.
-* **Lokal als Python Desktop-App (`tkinter`):**
-  ```bash
-  python pcep_quiz_app.py
-  ```
-  *(Nutzt ausschließlich die Python-Standardbibliothek – kein `pip install` erforderlich!)*
+* **Aktuelle Web-App:** [Ultimate 300 starten](https://vuki73.github.io/pcep-gehirn-trainer/) oder die lokale `index.html` im Browser öffnen.
+* `index.html` ist die maßgebliche Web-Version. `PCEP_Gehirn_Trainer_Ultimate.html` verweist aus Kompatibilitätsgründen auf diese Datei und enthält keine zweite Fragenbank mehr.
+* **Legacy-Desktop (Tkinter, 200 Fragen):** `python pcep_quiz_app.py`. Dieser ältere Stand unterstützt die neuen Web-Fragetypen und die korrigierte Prüfungssimulation noch nicht vollständig. Für die aktuelle Prüfungsvorbereitung wird die Web-App empfohlen. Tkinter benötigt eine Python-Installation mit Tk-Unterstützung.
 
----
+Die Web-App verwendet keine zusätzlichen JavaScript-Bibliotheken; Schriftarten werden über Google Fonts geladen. Lernfortschritte der Web-App und der alten Desktop-App sind getrennt gespeichert.
 
-## ⌨️ Tastatur-Steuerung (Web & Desktop)
+## ⌨️ Tastatur-Steuerung (Web)
 
 | Taste | Aktion |
 | :--- | :--- |
-| **`1` – `4`** oder **`A` – `D`** | Antwortmöglichkeit A, B, C oder D auswählen |
-| **`Enter`** | Nächste Frage aufrufen |
-| **`Ü`** oder **`T`** | 🇩🇪 Deutsche Übersetzung der Frage ein-/ausblenden |
-| **`←`** / **`→`** | Zwischen Fragen in der Prüfungssimulation blättern |
+| **`1`–`4`** oder **`A`–`D`** | Antwort oder Fragment auswählen |
+| **`Enter`** | Auswahl im Lernmodus prüfen / nächste Frage |
+| **`Ü`** oder **`T`** | Deutsche Übersetzung ein-/ausblenden |
+| **`←` / `→`** | In der Prüfungssimulation blättern |
+
+Bei Sortieraufgaben und Code-Lücken sind Drag-and-Drop oder Klickauswahl möglich. Die echte beaufsichtigte Prüfung ist ohne unerlaubte Hilfsmittel abzulegen.
 
 ---
 
